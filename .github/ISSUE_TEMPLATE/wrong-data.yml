@@ -1,0 +1,36 @@
+name: Wrong or missing data
+description: A number, a score or a match that looks wrong or is missing
+labels: ["data"]
+body:
+  - type: input
+    id: question
+    attributes:
+      label: What did you ask?
+      placeholder: "How many titles did Carlos Alcaraz win in 2025?"
+    validations:
+      required: true
+  - type: textarea
+    id: got
+    attributes:
+      label: What did you get?
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect, and where does that figure come from?
+      description: A link to the source helps a lot.
+    validations:
+      required: true
+  - type: dropdown
+    id: tour
+    attributes:
+      label: Tour
+      options: ["ATP", "WTA", "Both"]
+    validations:
+      required: true
+  - type: textarea
+    id: sql
+    attributes:
+      label: SQL the model ran (optional)
+      render: sql

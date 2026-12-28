@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.hawk-ai-tennis/tennis-mcp",
+  "title": "Hawk-AI Tennis",
+  "description": "660,000+ ATP, WTA and Challenger matches since 1968: stats, point by point, rankings, Elo. Free.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/hawk-ai-tennis/tennis-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://hawk-ai.io",
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/hawk-ai-tennis/tennis-mcp/main/assets/logo.png",
+      "mimeType": "image/png",
+      "sizes": ["400x400"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.hawk-ai.io/mcp"
+    }
+  ]
+}

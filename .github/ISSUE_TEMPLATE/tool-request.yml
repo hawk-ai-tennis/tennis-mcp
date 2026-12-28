@@ -1,0 +1,20 @@
+name: Tool or data request
+description: A tool, a statistic or a dataset you would like to see
+labels: ["request"]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: What would you like to ask or do?
+      placeholder: "I would like to compare two players' results in fifth sets."
+    validations:
+      required: true
+  - type: textarea
+    id: today
+    attributes:
+      label: What happens today when you try?
+  - type: dropdown
+    id: use
+    attributes:
+      label: What do you use Hawk-AI for?
+      options: ["Research and curiosity", "Content and social posts", "Betting analysis", "Other"]
